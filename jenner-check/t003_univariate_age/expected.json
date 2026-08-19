@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T09:55:00Z",
+  "_captured_run_id": "r_6e80ace83f70447fa2df1f69f504d866",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA eda",
+    "NOTE: Read 30 rows from DATALINES.",
+    "NOTE: Wrote eda (30 rows, 2 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

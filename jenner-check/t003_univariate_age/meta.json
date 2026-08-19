@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_univariate_age",
+  "source_file": "Med_App_Program.sas",
+  "source_blob_sha": "d791b12552400c43a4875279ad507fb53a413502",
+  "source_commit": "6bef6d9cda0b57220060b1b5289dfbbc5d4872fc",
+  "notes": "PROC UNIVARIATE with CLASS show and an overlaid AGE histogram (the 'does age affect show-up' question), copied unmodified; feeding data is inline DATALINES with Show(0/1)/Age pairs standing in for the cleaned EDA dataset."
+}

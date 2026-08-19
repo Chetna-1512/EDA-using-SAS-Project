@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA eda
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote eda (25 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA day_cat
+
+
+NOTE: Read 25 rows from eda.
+NOTE: Wrote day_cat (25 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: ODS Graphics is OFF.
