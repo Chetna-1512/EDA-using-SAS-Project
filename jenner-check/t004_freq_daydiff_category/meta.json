@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_freq_daydiff_category",
+  "source_file": "Med_App_Program.sas",
+  "source_blob_sha": "d791b12552400c43a4875279ad507fb53a413502",
+  "source_commit": "6bef6d9cda0b57220060b1b5289dfbbc5d4872fc",
+  "notes": "day_diff bucketing DATA step (Same Day/Few Days/More than 4/More than 15) plus the two PROC FREQ calls (day_diff2 distribution and show*day_diff2 cross-tab), copied unmodified; feeding data is inline DATALINES with Show(0/1)/day_diff pairs standing in for the date-part-derived day_diff earlier in the pipeline."
+}

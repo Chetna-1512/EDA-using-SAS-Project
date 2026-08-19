@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_show_gender",
+  "source_file": "Med_App_Program.sas",
+  "source_blob_sha": "d791b12552400c43a4875279ad507fb53a413502",
+  "source_commit": "6bef6d9cda0b57220060b1b5289dfbbc5d4872fc",
+  "notes": "PROC FREQ show*gender cross-tab (the 'is gender related to no-shows' question), copied unmodified; feeding data is inline DATALINES matching the cleaned EDA dataset's Show(0/1)/Gender/Age shape, standing in for the Kaggle-derived import upstream."
+}
